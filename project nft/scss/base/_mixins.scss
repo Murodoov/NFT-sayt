@@ -1,0 +1,126 @@
+.container {
+  max-width: var(--container-size);
+  margin: auto;
+}
+
+.purple-btn {
+  padding-block: 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  background: var(--purple);
+  color: #fff;
+  font-weight: 600;
+  line-height: 140%;
+  border-radius: 20px;
+  border: 2px solid var(--purple);
+  i {
+    transition: 0.3s all;
+  }
+  transition: 0.3s all;
+  &:hover {
+    background: none;
+    i {
+      color: var(--purple);
+    }
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: var(--subtitle-size);
+  line-height: 160%;
+  text-transform: capitalize;
+  color: #fff;
+}
+
+.little_title {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 140%;
+  color: #fff;
+}
+
+.owner {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  line-height: 140%;
+}
+
+.title {
+  font-weight: 600;
+  font-size: var(--title-size);
+  line-height: 120%;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.empty_btn {
+  padding-inline: 50px;
+  padding-block: 19px;
+  background: none;
+  border: 2px solid var(--purple);
+  color: #fff;
+  font-weight: 600;
+  line-height: 140%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  border-radius: 20px;
+  transition: 0.3s all;
+  i {
+    color: var(--purple);
+    transition: 0.3s all;
+  }
+  &:hover {
+    background: var(--purple);
+    i {
+      color: #fff;
+    }
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.headline {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.form {
+  position: relative;
+  display: flex;
+  input {
+    width: 100%;
+    height: 60px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    padding-left: 20px;
+  }
+  button {
+    position: absolute;
+    right: 0;
+    height: 60px;
+    padding-inline: 50px;
+    &:hover {
+      background: #fff;
+      color: var(--purple);
+    }
+  }
+}
+
+.small_btn {
+  display: none;
+}
